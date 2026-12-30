@@ -1,53 +1,60 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta http-equiv="x-ua-compatible" content="ie=edge" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>
-            Yuxin Yang - Personal Website
-        </title>
-        <link rel="stylesheet" href="main.css" />
-    </head>
-    <body>
-            <span class="toggle"></span>
-            <script>
-                document.querySelector('.toggle').addEventListener('click', function() {
-                    this.classList.add('animate');
-                    setTimeout(() => {
-                        this.classList.toggle('active');
-                        document.documentElement.classList.toggle('night-mode');
-                    }, 150);
-    
-                    setTimeout(() => this.classList.remove('animate'), 300); 
-                    });
-            </script>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Neuro-symbolic learning and planning for intelligent systems.">
+  <title>Yuxin Yang</title>
+  <link rel="stylesheet" href="main.css">
+  <script defer src="main.js?v=2"></script>
+  <script defer src="assets/candle.js?v=2"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html" aria-label="Yuxin Yang, home"><b>&gt;_</b> yuxiny.xyz</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <button class="theme" aria-label="Switch color theme" hidden>
+      <svg width="19" height="19" viewBox="0 0 19 19" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+        <path class="moon" d="M7 1h4v2H9v2H7v5h2v2h2v1h5v-2h2v3h-2v2h-3v2H6v-2H3v-3H1V6h2V4h2V2h2Z"/>
+        <path class="sun" d="M9 0h2v3H9zM9 16h2v3H9zM0 9h3v2H0zM16 9h3v2h-3zM3 3h2v2H3zM14 3h2v2h-2zM3 14h2v2H3zM14 14h2v2h-2zM7 5h6v2h2v6h-2v2H7v-2H5V7h2z"/>
+      </svg>
+    </button>
+  </header>
 
-            <section id="content">
-                <img src="avatar.jpg" alt="Yuxin Yang" class="avatar" />
-                <h1>
-                    Hi, I'm Yuxin Yang
-                </h1>
-                <p class="research-intro">
-                    My research philosophy is rooted in neuro-symbolism.<br />
-                    My work addresses a gap in structured learning for intelligent cyber-physical systems and is organized around a Sense–Think–Act research agenda.
-                    This research will lead to a monograph entitled Structured Learning and Risk-Aware Predictive Planning for Adaptive Coupled Systems.
-                </p>
-                <p> 
-                    Feel free to contact me via <span class="custom-font"> [yuxiny dot xyz] at outlook dot com. </span> <a class="github-link" href="https://github.com/yxyxyz" aria-label="GitHub profile" title="GitHub">
-                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
-                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
-                        </svg>
-                    </a>
-                </p>                
-            </section> 
-            <!-- <section id="selected"> 
-            %    <p> Selected papers: test use
-            %        <li>
-            %            safe reinforcement learning through a unified approach using primal-dual augmented lagrangian method and invariant learning. <a href="arxiv.org" title="preprint">arxiv.org </a>
-            %        </li>
-            %    </p>
-            %</section>-->
-    </body>
+  <main class="home">
+    <div class="intro">
+      <div class="identity">
+        <img class="avatar" src="avatar.jpg" width="80" height="80" alt="">
+        <h1>Yuxin Yang</h1>
+      </div>
+      <div class="copy">
+        <p>I study how to build a system that can estimate, learn, and execute.</p>
+        <p>My research takes a neuro-symbolic view for learning and planning in intelligent systems. I organize this work around three questions: how do systems <strong><em>sense</em></strong>, <strong><em>think</em></strong>, and <strong><em>act</em></strong>?</p>
+      </div>
+      <div class="contact">
+        <button class="mail" aria-expanded="false" aria-controls="email" hidden><svg width="16" height="13" viewBox="0 0 16 13" aria-hidden="true"><path d="M1 1h14v11H1zM1 2l7 5 7-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Email</button>
+        <span>·</span>
+        <a href="https://github.com/yxyxyz" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+      <div class="address" id="email">[yuxiny dot xyz] at outlook dot com</div>
+    </div>
+    <button class="scene" aria-label="Tip the candle" aria-pressed="false" hidden>
+      <canvas id="candle" width="124" height="114" aria-hidden="true"></canvas>
+      <span class="hint">[ tilt candle ]</span>
+    </button>
+  </main>
 
+  <footer>
+    <div class="quote">
+      <span class="slash" aria-hidden="true">//</span>
+      <span class="words" lang="zh-Hans">精神居形体，犹火之然烛矣。</span>
+    </div>
+    <button class="translate" aria-label="Show English translation" hidden>EN</button>
+    <span class="credit" lang="zh-Hans">桓谭《新论》</span>
+  </footer>
+</body>
 </html>
