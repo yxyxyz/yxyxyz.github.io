@@ -8,7 +8,7 @@ const systemTheme = matchMedia("(prefers-color-scheme: dark)");
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 let night = systemTheme.matches;
 let english = false;
-let tilt = false;
+let tended = false;
 
 function updateTheme() {
   document.documentElement.dataset.theme = night ? "dark" : "light";
@@ -36,13 +36,14 @@ function updateQuote() {
   const credit = document.querySelector(".credit");
   words.lang = credit.lang = english ? "en" : "zh-Hans";
   if (english) {
-    words.textContent = tilt
-      ? "He steadied and turned it, and the flame recovered."
+    words.textContent = tended
+      ? "When the oil runs low, refill the lamp. When a candle burns down, replace it."
       : "The spirit dwells in the body as a flame burns on a candle.";
   } else {
-    words.textContent = tilt ? "乃扶持转侧，火遂度而复。" : "精神居形体，犹火之然烛矣。";
+    words.textContent = tended ? "灯烛尽，当益其脂，易其烛。" : "精神居形体，犹火之然烛矣。";
   }
   credit.textContent = english ? "Huan Tan, Xinlun" : "桓谭《新论》";
+  if (tended) credit.textContent = english ? "Liu Boshi · Huan Tan, Xinlun" : "刘伯师 · 桓谭《新论》载";
   translate.textContent = english ? "中" : "EN";
   translate.setAttribute("aria-label", english ? "Show Chinese original" : "Show English translation");
 }
@@ -60,18 +61,6 @@ if (mail) {
   mail.addEventListener("click", () => {
     address.hidden = !address.hidden;
     mail.setAttribute("aria-expanded", String(!address.hidden));
-  });
-}
-
-if (scene) {
-  scene.hidden = false;
-  scene.addEventListener("click", () => {
-    tilt = !tilt;
-    scene.setAttribute("aria-pressed", String(tilt));
-    scene.setAttribute("aria-label", tilt ? "Steady the candle" : "Tip the candle");
-    scene.querySelector(".hint").textContent = tilt ? "[ steady candle ]" : "[ tilt candle ]";
-    updateQuote();
-    document.dispatchEvent(new Event("redraw"));
   });
 }
 
@@ -174,7 +163,7 @@ function pixelArt(id, paint, { animated = false } = {}) {
   function redraw() {
     c.clearRect(0, 0, canvas.width, canvas.height);
     paint({
-      c, box, line, poly, oval, night, tilt, frame,
+      c, box, line, poly, oval, night, frame,
       ink: "#332c30", edge: night ? "#161921" : "#403339", gold: "#c47c31",
       light: "#ffda79", cream: "#fff0bb", brown: "#7f492c"
     });

@@ -169,7 +169,7 @@ footer {
 .contact span { display: flex; align-items: center; color: var(--sub); }
 .mail[hidden] + span { display: none; }
 .address { font: 12px/1.6 var(--mono); overflow-wrap: anywhere; }
-.scene { flex-direction: column; width: 100%; max-width: 340px; justify-self: center; gap: 0; }
+.scene { flex-direction: column; width: 100%; max-width: 356px; justify-self: center; gap: 0; }
 .hint { color: var(--sub); font: 12px/1.5 var(--mono); margin-top: 6px; }
 
 /* Publications and research notes */
@@ -214,7 +214,7 @@ figcaption span { font-size: 12px; letter-spacing: .02em; color: var(--sub); }
   main { padding: 28px 0; }
   .home { display: flex; flex-direction: column-reverse; gap: 22px; text-align: center; }
   .intro { max-width: 100%; }
-  .scene { width: 185px; }
+  .scene { width: 194px; }
   .identity { justify-content: center; }
   .home h1 { width: 285px; }
   .contact { justify-content: center; }
