@@ -193,12 +193,35 @@ footer {
 .row canvas { max-width: 330px; place-self: center; }
 .meta { display: flex; align-items: center; gap: 13px; font: 13px var(--prose); color: var(--accent); margin-top: 5px; }
 .meta span { color: var(--sub); }
-.preview { color: var(--accent); font: 12px/1.6 var(--mono); margin-top: 10px; }
+.preview { color: var(--accent); font: 12px/1.6 var(--mono); margin-bottom: 14px; }
+.preview button {
+  font: inherit;
+  min-width: 32px;
+  min-height: 26px;
+  margin: -3px 0 -3px 6px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.preview button:lang(zh-Hans) { font-family: var(--serif); }
+.preview button:hover { color: var(--ink); }
 .essay { grid-template-columns: minmax(0, 1.52fr) minmax(0, 1fr); align-items: center; gap: 5%; }
-article { max-width: 68ch; font-size: 15px; }
+article { grid-column: 1; max-width: 68ch; font-size: 15px; }
 article h2 { font-size: 20px; }
-article :lang(zh-Hans) { font-family: var(--serif); white-space: nowrap; }
-.night-talk { width: 100%; max-width: 380px; justify-self: center; }
+article:lang(zh-Hans) { font: 16px/1.85 var(--serif); }
+article:lang(zh-Hans) h2 { font-family: inherit; text-wrap: wrap; }
+article:lang(zh-Hans) h2 span { display: inline-block; }
+article span[lang="zh-Hans"] { font-family: var(--serif); white-space: nowrap; }
+.essay-art { width: 100%; max-width: 380px; justify-self: center; }
+.astra-scene { position: relative; }
+.astra-scene img {
+  position: absolute;
+  image-rendering: pixelated;
+  left: 67%;
+  bottom: 5%;
+  height: 91%;
+  width: auto;
+  transform: translateX(-50%);
+}
 figcaption { text-align: center; font: 15px/1.85 var(--serif); margin-top: 12px; letter-spacing: .045em; }
 figcaption span { font-size: 12px; letter-spacing: .02em; color: var(--sub); }
 
@@ -208,7 +231,7 @@ figcaption span { font-size: 12px; letter-spacing: .02em; color: var(--sub); }
 }
 @media (max-width: 690px) {
   .essay { grid-template-columns: 1fr; gap: 20px; }
-  .night-talk { max-width: 270px; }
+  .essay-art { max-width: 270px; }
 }
 @media (max-width: 640px) {
   main { padding: 28px 0; }

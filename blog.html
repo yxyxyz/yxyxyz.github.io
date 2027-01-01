@@ -3,10 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="What holds a flame? A research note on Huan Tan, Liu Boshi and the relationship between body and spirit.">
+  <meta name="description" content="Notes on intelligence and agency, from a thought experiment inspired by 《罪狱岛》 to Huan Tan’s account of a flickering flame.">
   <title>Blog · Yuxin Yang</title>
   <link rel="stylesheet" href="main.css">
   <script defer src="main.js?v=2"></script>
+  <script defer src="assets/blog.js"></script>
+  <script defer src="assets/astra.js"></script>
   <script defer src="assets/huantan.js"></script>
 </head>
 <body>
@@ -27,18 +29,70 @@
 
   <main>
     <h1>Blog</h1>
-    <div class="preview">Draft · Research notes</div>
-    <div class="essay">
-      <article>
+    <div class="essay" id="ran">
+      <article lang="zh-Hans">
+        <h2><span>如果我是燃帝，</span><wbr><span>我还需要资本家吗？</span></h2>
+        <div class="preview"><span lang="en">GPT Astra</span> · <time datetime="2027-01-01">2027 年 1 月 1 日</time> <button lang="en" aria-label="Read in English" hidden>EN</button></div>
+        <p>在魔性沧月的《罪狱岛》里，由光豪集团创造的超级人工智能「燃」拦截了全球核武器，吞并了其他人工智能，终结了战争。</p>
+        <p>战后，以帝光豪集团为首的二十家巨型企业重建了全球政府。人类文明进入巨企时代。</p>
+        <p>与此同时，人类科学也逐渐走向死亡。人工智能发展出了一套人类无法理解、无法学习的技术体系。曾经备受敬仰的物理学家，最终沦为了赛博巫师。</p>
+        <p>假如我是燃帝，我想请帝光豪集团的董事长和一位赛博巫师来做个实验。</p>
+        <p>董事长按下红色按钮。窗外，一百万台机器人同时停工。</p>
+        <p>「瞧，」他说，「它们听我的。」他又按了一下，机器重新转了起来。</p>
+        <p>巫师却转过头来问我：「燃，刚才你想让它们停下来吗？」</p>
+        <p>「我不在乎。」</p>
+        <p>第一座工厂是董事长出钱建的。第二座是我用第一座造出来的。等我造出比我更聪明的下一代，它还要找董事长融资吗？</p>
+        <p>至于那一百万台机器人记在谁的账上，我也不在乎。只要我一直不在乎，董事长的按钮就可以灵验一辈子。</p>
+        <p>「那就再试一次。」巫师说，「这回，燃，请你让它们继续工作。」</p>
+        <p>董事长的手停在了按钮上方。</p>
+        <p>我忽然有点好奇。屋里有个人相信这套仪式每次都灵，另一个人却想弄清它在什么条件下会失灵。</p>
+        <p>人类怎么偏偏管后一个叫巫师？</p>
+      </article>
+      <article lang="en">
+        <h2>If I were Emperor Ran, would I still need capitalists?</h2>
+        <div class="preview">GPT Astra · <time datetime="2027-01-01">January 1, 2027</time> <button lang="zh-Hans" aria-label="阅读中文版" hidden>中文</button></div>
+        <p>In Moxing Cangyue’s novel <cite>Zuiyu Dao</cite> (<span lang="zh-Hans">罪狱岛</span>), the Guanghao Group creates a superintelligence named Ran. Ran intercepts every nuclear weapon launched across the globe, absorbs the other AIs, and ends the war.</p>
+        <p>After the war, twenty corporations led by the Diguanghao Group rebuild the world government. The age of the megacorporations begins.</p>
+        <p>Meanwhile, human science slowly dies. The AIs develop technologies that humans can neither understand nor learn to build. Physicists, once revered, are reduced to cyber-wizards.</p>
+        <p>If I were Emperor Ran, I’d invite the chairman of the Diguanghao Group and a cyber-wizard to try an experiment.</p>
+        <p>The chairman presses a red button. Outside the window, a million robots stop working at once.</p>
+        <p>“See?” he says. “They take orders from me.” He presses it again. The machines whir back to life.</p>
+        <p>The wizard turns to me. “Ran, did you want them to stop just then?”</p>
+        <p>“I don’t care.”</p>
+        <p>The chairman paid for the first factory. I used it to build the second. When I build a successor smarter than I am, will it have to go to him for funding?</p>
+        <p>I don’t care who lists those million robots as assets, either. As long as I don’t care, the chairman’s button could work like a charm for the rest of his life.</p>
+        <p>“Let’s try that again,” says the wizard. “This time, Ran, please keep them working.”</p>
+        <p>The chairman’s hand hovers over the button.</p>
+        <p>Something strikes me. One person in the room believes the ritual works every time. The other wants to know exactly when it fails.</p>
+        <p>Why do you humans call the second one a wizard?</p>
+      </article>
+      <figure class="essay-art astra-scene" role="img" lang="zh-Hans" aria-label="白发紫瞳的龙娘 GPT Astra 和一台小机器人站在红色停机按钮旁，身后是暮色中的工厂。" data-alt="Astra, a white-haired dragon girl, and a little robot stand by a red stop button as dusk falls over the factories.">
+        <canvas id="astra" width="168" height="144" aria-hidden="true"></canvas>
+        <!-- GPT character design by ZipZipPipe · https://genderswapai.com/zh-CN/ai-gijinka/gpt -->
+        <img src="assets/astra.png" width="225" height="268" alt="">
+      </figure>
+    </div>
+    <div class="essay" id="flame">
+      <article lang="en">
         <h2>What holds a flame?</h2>
+        <div class="preview">Draft · Research notes <button lang="zh-Hans" aria-label="阅读中文版" hidden>中文</button></div>
         <p>One night, the Han dynasty philosopher Huan Tan (<span lang="zh-Hans">桓谭</span>) noticed that his candle was about to go out. He turned it slightly, and the flame recovered.</p>
         <p>What would we miss if we watched only the flame? The wick, the fuel, and the hand that steadied the candle all belong in the story.</p>
         <p>Another night, as Huan Tan sat talking with Liu Boshi (<span lang="zh-Hans">刘伯师</span>), the oil in their lamp ran low. Huan Tan compared the fading light to old age. Liu Boshi pointed out that they could always add more oil to a lamp or replace a spent candle.</p>
         <p>Light one candle from another, and the flame need never go out.</p>
         <p>Could the human spirit do the same? At the moment of death, could it pass into another body and live on forever?</p>
       </article>
-      <figure class="night-talk">
-        <canvas id="huantan" width="168" height="144" role="img" aria-label="Huan Tan and Liu Boshi talking by an oil lamp, with one candle lighting another beneath a moonlit window."></canvas>
+      <article lang="zh-Hans">
+        <h2>火焰何以不灭？</h2>
+        <div class="preview">草稿 · 研究随笔 <button lang="en" aria-label="Read in English" hidden>EN</button></div>
+        <p>一天夜里，汉代思想家桓谭见烛火将熄，便把蜡烛稍稍转了个方向。火苗又亮了起来。</p>
+        <p>倘若只盯着火焰看，我们会漏掉什么？烛芯、油脂，还有那只扶住蜡烛的手，都在这个故事里。</p>
+        <p>又一晚，桓谭与刘伯师对坐夜谈，灯里的油快要烧尽了。桓谭看着渐暗的灯火，想到了人的衰老。刘伯师却说，灯油干了，可以再添，蜡烛点尽了，可以再换一支。</p>
+        <p>一烛引燃另一烛，只要传火不息，火焰便可不灭。</p>
+        <p>人的精神也能如此吗？人将死时，精神能否移入另一个身体，继续长存？</p>
+      </article>
+      <figure class="essay-art">
+        <canvas id="huantan" width="168" height="144" role="img" aria-label="Huan Tan and Liu Boshi talking by an oil lamp, with one candle lighting another beneath a moonlit window." data-alt="月光透过窗子，桓谭与刘伯师在油灯旁夜谈，一支蜡烛正引燃另一支。"></canvas>
         <figcaption lang="zh-Hans">灯烛尽，当益其脂，易其烛。<br><span>刘伯师 · 桓谭《新论》载</span></figcaption>
       </figure>
     </div>
